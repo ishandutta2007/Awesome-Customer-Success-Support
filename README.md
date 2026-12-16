@@ -1,46 +1,44 @@
-# Awesome-Customer-Success-Support
+![Awesome Customer Success & Support Banner](assets/banner.svg)
 
-## Top Customer Success & Support Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Customer-Success-Support?style=flat-square" alt="GitHub stars"/>
+  <img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Customer-Success-Support?style=flat-square" alt="Last Commit"/>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🚀 Awesome Customer Success & Support
 
+> **Curated List of Top Customer Success Software, SaaS Platforms & Open-Source Helpdesk Projects**  
+> *Focused on Customer Health Scoring, Churn Prevention, Onboarding Playbooks, Product Adoption Analytics, NPS/CSAT Surveys & Omnichannel Support*  
+> **Last updated: December 2026**
 
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
+This repository tracks notable **SaaS platforms** and **open-source GitHub projects** for **Customer Success & Support**. These tools help Customer Success Managers (CSMs), RevOps teams, and support leaders track account health scores, detect product usage drops and churn risks early, orchestrate onboarding and QBR playbooks, capture NPS/CSAT feedback, and resolve customer issues across unified omnichannel inboxes.
 
-*Focused on Customer Health Scoring, Churn Prevention, Onboarding Playbooks, Product Adoption Analytics, NPS/CSAT Surveys & Omnichannel Support*  
+**Keywords:** `customer success software`, `open source helpdesk`, `churn prevention tools`, `customer health scoring`, `NPS CSAT surveys`, `omnichannel support`, `product adoption analytics`, `self-hosted CRM`.
 
-**Last updated: December 2026**
+---
 
+## 📑 Table of Contents
 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS / Hosted Platforms](#️-saas--hosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [⭐ Star History](#-star-history)
+- [☕ Support](#-support)
 
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Customer Success & Support**. These tools help Customer Success Managers (CSMs) and support leaders track account health scores, detect product usage drops and churn risks early, orchestrate onboarding and QBR playbooks, capture NPS/CSAT feedback, and resolve customer issues across unified omnichannel inboxes.
+---
 
+## 📊 Sector Overview & Market Dynamics
 
+- **Estimated Market Size:** The global Customer Success Software market is valued at approximately **$2.68 billion to $3.38 billion in 2026** (up from ~$2.20B–$2.72B in 2025, with broader ecosystem estimates reaching ~$5.45B), growing at a **11%–22% CAGR** driven by subscription retention and AI-assisted support automation.
+- **Market Structure:** The sector is **moderately fragmented** rather than winner-take-all—while a concentrated top tier of enterprise suites and category leaders (e.g., Oracle, Zendesk, Intercom, Freshworks, Gainsight) anchors large deployments, a vibrant long tail of specialized point solutions, AI-native startups, and open-source stacks competes aggressively across mid-market and developer-led teams.
 
-**Examples** include Oracle Customer Success Services, Gainsight, Totango, ChurnZero, Planhat, Catalyst, Vitally, Zendesk, Intercom, and Freshdesk (the category leaders). 
+---
 
-
-
-**Open-source emphasis**: Dedicated open-source Customer-Success-only platforms are rare because health scoring combines product telemetry, CRM account records, billing data, and support desks; therefore, this section is heavily expanded with every major active project for omnichannel support & live chat (`Chatwoot`, `Zammad`, `FreeScout`, `Frappe Helpdesk`), product adoption & behavioral health tracking (`PostHog`, `Umami`, `Matomo`, `RudderStack`), NPS/CSAT & onboarding surveys (`Formbricks`, `LimeSurvey`), open-source CRMs & account hubs (`Twenty`, `EspoCRM`, `Odoo`), and Customer Health BI & renewal playbooks (`Apache Superset`, `Metabase`, `dbt`, `n8n`) — ideal for CS leaders, RevOps teams, and SaaS founders building sovereign customer success stacks.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS / Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -54,158 +52,120 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[ChurnZero](https://churnzero.com)** | Real-time Customer Success software engineered for subscription businesses to track product adoption, automate renewal playbooks, run in-app NPS surveys, and prevent churn. | Starts at ~$12,000/year (median ~$44,000–$48,000/year) | Demo/walkthrough only via sales (no self-serve free trial or free version) | ~$34M+ total funding (150–220+ employees) |
 | **[Vitally](https://vitally.io)** | All-in-one Customer Success productivity workspace combining account health metrics, collaborative project playbooks, shared notes, and automated alerts for B2B SaaS teams. | Starts at ~$299/month (Tech-Touch; median ~$35,000/year) | Personalized sandbox trial after sales demo (no self-serve trial or free plan) | ~$15M–$25M est. ARR; ~$40.2M total funding |
 
+---
 
+## 🛠️ Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
-
-
-- **[Chatwoot](https://github.com)**  
-
-  Leading open-source omnichannel customer engagement suite uniting website live chat, email, WhatsApp, SMS, social channels, a self-service Help Center, and custom user attributes.
-
-
-
-- **[PostHog](https://github.com)**  
-
-  All-in-one open-source product analytics and customer experience suite providing group/account-level usage tracking, retention cohorts, session replay, feature flags, and in-app surveys.
-
-
-
-- **[Formbricks](https://github.com)**  
-
-  Open-source Experience Management platform enabling targeted in-app NPS, CSAT, and CES micro-surveys triggered by specific user milestones or churn signals.
-
-
-
-- **[Twenty](https://github.com)**  
-
-  Modern, extensible open-source CRM platform ideal for managing B2B customer accounts, renewal dates, stakeholder relationships, notes, and CSM task pipelines.
-
-
-
-- **[Zammad](https://github.com)**  
-
-  Web-based open-source helpdesk and customer support ticketing system offering omnichannel intake, SLA escalations, customer organization views, and webhook automations.
-
-
-
-- **[ERPNext (Frappe CRM & Helpdesk)](https://github.com)**  
-
-  Open-source CRM and Helpdesk suite built on the Frappe Framework uniting customer accounts, subscription renewals, SLA support tickets, and knowledge base articles.
-
-
-
-- **[Odoo (CRM, Subscriptions, Helpdesk & Knowledge)](https://github.com)**  
-
-  Modular open-source business suite connecting recurring subscription lifecycle stages, renewal alerts, customer helpdesk tickets, and collaborative onboarding docs.
-
-
-
-- **[EspoCRM](https://github.com)**  
-
-  Fast, lightweight open-source CRM featuring custom account health fields, BPM workflow automation, renewal reminders, and full REST API integration.
-
-
-
-- **[RudderStack (`rudder-server`)](https://github.com)**  
-
-  Open-source warehouse-first Customer Data Platform streaming product adoption events and account traits into warehouses and CSM workspaces.
-
-
-
-- **[Apache Superset](https://github.com)** & **[Metabase](https://github.com)**  
-
-  Enterprise-ready open-source BI workspaces widely used to build weighted Customer Health Scorecards, Net Dollar Retention (NDR) cohorts, and CSM portfolio dashboards.
-
-
-
-- **[Dittofeed](https://github.com)**  
-
-  Open-source customer engagement and lifecycle messaging engine triggering automated onboarding tips, usage nudges, and renewal check-ins from live product events.
-
-
-
-- **[Outline](https://github.com)** & **[BookStack](https://github.com)**  
-
-  Self-hosted knowledge base platforms used to build shared customer onboarding portals, QBR playbooks, and searchable Help Centers.
-
-
-
-- **[FreeScout](https://github.com)**  
-
-  Lightweight, self-hosted Help Scout and Zendesk alternative built on PHP/Laravel with shared customer inboxes, collision detection, and modular plugins.
-
-
-
-- **[Plane](https://github.com)**  
-
-  Self-hosted project and milestone tracking workspace adaptable for managing structured B2B customer onboarding plans, implementation checklists, and feature requests.
-
-
-
-- **[Fider](https://github.com)**  
-
-  Open-source customer feedback and feature-voting portal allowing customers to submit ideas, upvote roadmap items, and receive status updates.
-
-
-
-- **[Discourse](https://github.com)**  
-
-  Modern open-source community platform widely deployed as a customer advocacy hub, peer-to-peer product forum, and self-service knowledge base.
-
-
-
-- **[n8n](https://github.com)**  
-
+- **[n8n](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Workflow automation engine for orchestrating CS playbooks—alerting CSMs in Slack when account usage drops, triggering NPS follow-ups, and syncing Stripe/CRM renewal dates.
 
+- **[Apache Superset](https://github.com/apache/superset)** [![GitHub stars](https://img.shields.io/github/stars/apache/superset?style=social&color=white)](https://github.com/apache/superset/stargazers)  
+  Enterprise-ready open-source BI workspace widely used to build weighted Customer Health Scorecards, Net Dollar Retention (NDR) cohorts, and CSM portfolio dashboards.
 
+- **[Plane](https://github.com/makeplane/plane)** [![GitHub stars](https://img.shields.io/github/stars/makeplane/plane?style=social&color=white)](https://github.com/makeplane/plane/stargazers)  
+  Self-hosted project and milestone tracking workspace adaptable for managing structured B2B customer onboarding plans, implementation checklists, and feature requests.
 
-### Additional Strong Open-Source Options
+- **[Twenty](https://github.com/twentyhq/twenty)** [![GitHub stars](https://img.shields.io/github/stars/twentyhq/twenty?style=social&color=white)](https://github.com/twentyhq/twenty/stargazers)  
+  Modern, extensible open-source CRM platform ideal for managing B2B customer accounts, renewal dates, stakeholder relationships, notes, and CSM task pipelines.
 
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+  Modular open-source business suite connecting recurring subscription lifecycle stages, renewal alerts, customer helpdesk tickets, and collaborative onboarding docs.
 
+- **[Metabase](https://github.com/metabase/metabase)** [![GitHub stars](https://img.shields.io/github/stars/metabase/metabase?style=social&color=white)](https://github.com/metabase/metabase/stargazers)  
+  Fast, self-service open-source BI and analytics tool for tracking customer health metrics, product adoption funnels, and renewal pipelines.
 
-- **[dbt (Data Build Tool)](https://github.com)** for modeling composite Customer Health Scores (combining product active days, support ticket volume, NPS, and billing status) in SQL.
+- **[Discourse](https://github.com/discourse/discourse)** [![GitHub stars](https://img.shields.io/github/stars/discourse/discourse?style=social&color=white)](https://github.com/discourse/discourse/stargazers)  
+  Modern open-source community platform widely deployed as a customer advocacy hub, peer-to-peer product forum, and self-service knowledge base.
 
-- **[Umami](https://github.com)** and **[Matomo](https://github.com)** for privacy-first web and portal engagement tracking.
+- **[ERPNext](https://github.com/frappe/erpnext)** [![GitHub stars](https://img.shields.io/github/stars/frappe/erpnext?style=social&color=white)](https://github.com/frappe/erpnext/stargazers)  
+  Open-source ERP and CRM suite built on the Frappe Framework uniting customer accounts, subscription renewals, SLA support tickets, and knowledge base articles.
 
-- **[Cal.com](https://github.com)** for streamlined self-service Quarterly Business Review (QBR) and customer onboarding call scheduling.
+- **[PostHog](https://github.com/PostHog/posthog)** [![GitHub stars](https://img.shields.io/github/stars/PostHog/posthog?style=social&color=white)](https://github.com/PostHog/posthog/stargazers)  
+  All-in-one open-source product analytics and customer experience suite providing group/account-level usage tracking, retention cohorts, session replay, feature flags, and in-app surveys.
 
-- **[Onyx (formerly Danswer)](https://github.com)** for AI-powered customer support deflection and instant CSM account-history synthesis across tickets and docs.
+- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+  Fast, collaborative self-hosted knowledge base platform used to build shared customer onboarding portals, QBR playbooks, and searchable Help Centers.
 
-- Many community **SaaS Health Scoring & Churn Prediction** Python/SQL templates (`scikit-learn`, `lifelines`) for survival and retention cohort modeling.
+- **[Chatwoot](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+  Leading open-source omnichannel customer engagement suite uniting website live chat, email, WhatsApp, SMS, social channels, a self-service Help Center, and custom user attributes.
 
+- **[Umami](https://github.com/umami-software/umami)** [![GitHub stars](https://img.shields.io/github/stars/umami-software/umami?style=social&color=white)](https://github.com/umami-software/umami/stargazers)  
+  Privacy-first, lightweight open-source web and customer portal engagement analytics alternative to Google Analytics.
 
+- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+  Simple, self-hosted documentation and wiki platform organized into books and chapters for customer onboarding guides and internal support runbooks.
 
-**Frameworks for building custom systems**: Combine **PostHog + RudderStack** (product adoption telemetry), **dbt + Metabase / Superset** (Customer Health Scoring & NDR analytics), **Twenty / Odoo** (account & renewal CRM), **Chatwoot / Zammad** (omnichannel support), **Formbricks** (in-app NPS/CSAT), and **n8n** (automated CSM playbooks) for a sovereign Customer Success & Support stack.
+- **[dbt (Data Build Tool)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+  SQL-first data transformation framework for modeling composite Customer Health Scores (combining product active days, support ticket volume, NPS, and billing status).
 
+- **[Formbricks](https://github.com/formbricks/formbricks)** [![GitHub stars](https://img.shields.io/github/stars/formbricks/formbricks?style=social&color=white)](https://github.com/formbricks/formbricks/stargazers)  
+  Open-source Experience Management platform enabling targeted in-app NPS, CSAT, and CES micro-surveys triggered by specific user milestones or churn signals.
 
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+  Web-based open-source helpdesk and customer support ticketing system offering omnichannel intake, SLA escalations, customer organization views, and webhook automations.
 
-## How to Contribute
+- **[Papercups](https://github.com/papercups-io/papercups)** [![GitHub stars](https://img.shields.io/github/stars/papercups-io/papercups?style=social&color=white)](https://github.com/papercups-io/papercups/stargazers)  
+  Open-source live customer chat and messaging widget built in Elixir/React with Slack integration and customizable in-app support embeds.
 
+- **[FreeScout](https://github.com/freescout-help-desk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-help-desk/freescout?style=social&color=white)](https://github.com/freescout-help-desk/freescout/stargazers)  
+  Lightweight, self-hosted Help Scout and Zendesk alternative built on PHP/Laravel with shared customer inboxes, collision detection, and modular plugins.
 
+- **[Fider](https://github.com/getfider/fider)** [![GitHub stars](https://img.shields.io/github/stars/getfider/fider?style=social&color=white)](https://github.com/getfider/fider/stargazers)  
+  Open-source customer feedback and feature-voting portal allowing customers to submit ideas, upvote roadmap items, and receive status updates.
+
+- **[RudderStack (`rudder-server`)](https://github.com/rudderlabs/rudder-server)** [![GitHub stars](https://img.shields.io/github/stars/rudderlabs/rudder-server?style=social&color=white)](https://github.com/rudderlabs/rudder-server/stargazers)  
+  Open-source warehouse-first Customer Data Platform streaming product adoption events and account traits into warehouses and CSM workspaces.
+
+- **[osTicket](https://github.com/osTicket/osTicket)** [![GitHub stars](https://img.shields.io/github/stars/osTicket/osTicket?style=social&color=white)](https://github.com/osTicket/osTicket/stargazers)  
+  Widely deployed open-source support ticketing system routing email, web, and phone inquiries into structured SLA queues.
+
+- **[LimeSurvey](https://github.com/LimeSurvey/LimeSurvey)** [![GitHub stars](https://img.shields.io/github/stars/LimeSurvey/LimeSurvey?style=social&color=white)](https://github.com/LimeSurvey/LimeSurvey/stargazers)  
+  Mature open-source survey engine for running enterprise NPS, CSAT, onboarding feedback, and annual customer research programs.
+
+- **[EspoCRM](https://github.com/espocrm/espocrm)** [![GitHub stars](https://img.shields.io/github/stars/espocrm/espocrm?style=social&color=white)](https://github.com/espocrm/espocrm/stargazers)  
+  Fast, lightweight open-source CRM featuring custom account health fields, BPM workflow automation, renewal reminders, and full REST API integration.
+
+- **[Frappe Helpdesk](https://github.com/frappe/helpdesk)** [![GitHub stars](https://img.shields.io/github/stars/frappe/helpdesk?style=social&color=white)](https://github.com/frappe/helpdesk/stargazers)  
+  Modern, open-source customer support ticketing portal built on Frappe with SLA tracking, agent assignment rules, and knowledge base deflection.
+
+- **[Dittofeed](https://github.com/dittofeed/dittofeed)** [![GitHub stars](https://img.shields.io/github/stars/dittofeed/dittofeed?style=social&color=white)](https://github.com/dittofeed/dittofeed/stargazers)  
+  Open-source customer engagement and lifecycle messaging engine triggering automated onboarding tips, usage nudges, and renewal check-ins from live product events.
+
+> 💡 **Building a Sovereign Customer Success Stack:** Combine **PostHog + RudderStack** (product adoption telemetry), **dbt + Metabase / Superset** (Customer Health Scoring & NDR analytics), **Twenty / Odoo** (account & renewal CRM), **Chatwoot / Zammad** (omnichannel support), **Formbricks** (in-app NPS/CSAT), and **n8n** (automated CSM playbooks).
+
+---
+
+## 🤝 How to Contribute
 
 1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
+2. Add/edit entries in `README.md` (follow existing table/list format).
 3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit a PR with a short explanation.
 
-4. Submit PR with a short explanation.
+---
 
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-
+## ⚠️ Disclaimer
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
-
 - Customer Success and Support platforms aggregate customer usage telemetry, support transcripts, billing statuses, and PII; deployments must enforce TLS encryption, encryption at rest, SSO/MFA, RBAC, and regional privacy compliance (GDPR, CCPA/CPRA, India's DPDP Act).
-
 - Automated health-score alerts and AI support assistants should be regularly calibrated against real customer outcomes and provide clear human escalation paths.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Customer-Success-Support&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Customer-Success-Support&type=date&legend=top-left)
+
+---
+
+## ☕ Support
+
+Thank you for visiting **Awesome Customer Success & Support**! 🙏  
+If you found this curated list helpful for your team or project, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools
+- 📢 **Sharing** it with your Customer Success, RevOps, and Support communities
+
+If you'd like to support my open-source work directly, you can buy me a coffee via my **[GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)**!
