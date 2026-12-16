@@ -42,59 +42,17 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Gainsight CS & PX](https://gainsight.com)**  
-
-  Enterprise Customer Success and Product Experience platform uniting automated customer health scoring, renewal forecasting, CS playbooks, in-app onboarding guides, and community hubs.
-
-
-
-- **[Totango (Merged with Catalyst)](https://totango.com)**  
-
-  Modular Customer Success platform featuring SuccessBLOCs playbooks, real-time account health monitoring, renewal management, and customer journey orchestration.
-
-
-
-- **[ChurnZero](https://churnzero.com)**  
-
-  Real-time Customer Success software engineered for subscription businesses to track product adoption, automate renewal playbooks, run in-app NPS surveys, and prevent churn.
-
-
-
-- **[Planhat](https://planhat.com)**  
-
-  Modern customer platform uniting customer data, dynamic health scores, collaborative customer portals, revenue forecasting, and automated CS workflows.
-
-
-
-- **[Vitally](https://vitally.io)**  
-
-  All-in-one Customer Success productivity workspace combining account health metrics, collaborative project playbooks, shared notes, and automated alerts for B2B SaaS teams.
-
-
-
-- **[Oracle Customer Success Services & Fusion CX](https://oracle.com)**  
-
-  Enterprise customer lifecycle, cloud adoption, and proactive support suite connecting telemetry-driven account health with back-office ERP and subscription renewals.
-
-
-
-- **[Zendesk](https://zendesk.com)**  
-
-  Omnichannel customer service and engagement platform providing unified support ticketing, self-service Help Centers, SLA tracking, and AI resolution bots.
-
-
-
-- **[Intercom](https://intercom.com)**  
-
-  AI-first customer messaging and onboarding platform pairing in-app product tours, outbound lifecycle campaigns, and Fin AI support resolution.
-
-
-
-- **[Freshdesk & Freshdesk Customer Success (Freshworks)](https://freshworks.com)**  
-
-  Cloud customer support and success suite combining omnichannel ticketing, account health alerts, proactive outreach, and Freddy AI automation.
+| Platform | Description | Pricing | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oracle Customer Success Services & Fusion CX](https://oracle.com)** | Enterprise customer lifecycle, cloud adoption, and proactive support suite connecting telemetry-driven account health with back-office ERP and subscription renewals. | Starts at ~$175–$625+/user/month (10–25 user minimums) | Demo/PoC only via sales (OCI offers 30-day $300 credit + Always Free tier, not Fusion CX) | ~$71.8B TTM revenue; ~$300B–$340B+ market cap |
+| **[Zendesk](https://zendesk.com)** | Omnichannel customer service and engagement platform providing unified support ticketing, self-service Help Centers, SLA tracking, and AI resolution bots. | Starts at $19/agent/month (Suite Team at $55/agent/month) | 14-day free trial (no credit card required, Professional-tier features; no permanent free tier) | ~$1.5B+ annual revenue; acquired for $10.2B |
+| **[Intercom](https://intercom.com)** | AI-first customer messaging and onboarding platform pairing in-app product tours, outbound lifecycle campaigns, and Fin AI support resolution. | Starts at $29/seat/month (Essential, billed annually) + $0.99/Fin AI resolution | 14-day free trial (no credit card required, core features + trial AI allotments; no permanent free tier) | ~$400M+ ARR; acquired for $3.6B |
+| **[Freshdesk & Freshdesk Customer Success (Freshworks)](https://freshworks.com)** | Cloud customer support and success suite combining omnichannel ticketing, account health alerts, proactive outreach, and Freddy AI automation. | Starts at $19/agent/month (Growth, billed annually; Pro $55/agent/mo) | Free-forever plan capped at 2 agents (excludes automations, SLA, custom reports) | ~$934M TTM revenue; ~$2.9B–$3.3B market cap |
+| **[Gainsight CS & PX](https://gainsight.com)** | Enterprise Customer Success and Product Experience platform uniting automated customer health scoring, renewal forecasting, CS playbooks, in-app onboarding guides, and community hubs. | Starts at ~$1,200–$4,200/user/year (annual per-user license, +20–40% setup) | Demo/PoC only via sales for CS (no self-serve trial; limited trials occasionally for Gainsight PX) | ~$200M–$232M+ est. revenue; $1.1B+ valuation |
+| **[Planhat](https://planhat.com)** | Modern customer platform uniting customer data, dynamic health scores, collaborative customer portals, revenue forecasting, and automated CS workflows. | Starts at ~$1,150–$1,500+/month (billed annually, unlimited internal users) | Demo/PoC only via sales (no self-serve free plan or free trial) | ~$25M–$35M est. ARR; ~$530M–$550M valuation |
+| **[Totango (Merged with Catalyst)](https://totango.com)** | Modular Customer Success platform featuring SuccessBLOCs playbooks, real-time account health monitoring, renewal management, and customer journey orchestration. | Starts at ~$10,920/year (median ~$66,150/year, +$20k–$50k setup) | Demo/sales cycle only (legacy ~100-account community tier phased out) | ~$25M–$40M+ est. ARR; $146M–$149M total funding |
+| **[ChurnZero](https://churnzero.com)** | Real-time Customer Success software engineered for subscription businesses to track product adoption, automate renewal playbooks, run in-app NPS surveys, and prevent churn. | Starts at ~$12,000/year (median ~$44,000–$48,000/year) | Demo/walkthrough only via sales (no self-serve free trial or free version) | ~$34M+ total funding (150–220+ employees) |
+| **[Vitally](https://vitally.io)** | All-in-one Customer Success productivity workspace combining account health metrics, collaborative project playbooks, shared notes, and automated alerts for B2B SaaS teams. | Starts at ~$299/month (Tech-Touch; median ~$35,000/year) | Personalized sandbox trial after sales demo (no self-serve trial or free plan) | ~$15M–$25M est. ARR; ~$40.2M total funding |
 
 
 
